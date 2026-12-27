@@ -62,14 +62,14 @@ Notes ..
 
 ---
 
-DB ListFetch automatically.
+DB ListFetch automatically
 
-*   adjusts a given name (instead of the target cell, pass an existing name as the target) to the content.
-*   adjusts all names inside the data area to the height of the data area, if argument ExtendDataArea is >= 10.
-*   fills down formulas in an adjacent range passed in argument FormulaRange.
-*   fits column width if argument AutoFit is True.
-*   formats cells according to the first data line if argument AutoFormat is True.
-*   adds field names as the header if argument HeaderInfo is True.
+*   adjusts a given name (instead of the target cell pass an existing name as the target range) to the content to make reference via formulas easier.
+*   adjusts all names inside the data area to the height of the data area (pass a value >= 10 as argument ExtendDataArea) to make reference via formulas easier.
+*   fills down formulas in an adjacent range passed in argument FormulaRange, also extending the given name to cover these additional cells.
+*   fits column width to their maximum content if argument AutoFit is True.
+*   formats cells according to the formats in the first data line if argument AutoFormat is True.
+*   adds field names as the header row if argument HeaderInfo is True.
 *   adds row numbers if argument ShowRowNum is True.
 
 ???
